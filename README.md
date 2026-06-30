@@ -1,103 +1,344 @@
-# PDF Vault — Frontend
+# 📚 PDF Vault – AI Powered PDF Management System (Frontend)
 
-A React web app for managing and summarizing PDFs using AI.
-Built to be wrapped with Capacitor for Android (Play Store).
+> A modern AI-powered PDF management web application built with **React + Vite** that allows users to upload PDFs, organize documents, generate AI summaries, and manage their personal digital library.
 
-## Tech Stack
+---
 
-- **Framework** — React 18 + Vite
-- **Styling** — Inline styles + DM Sans font
-- **Icons** — Tabler Icons
-- **HTTP** — Axios
-- **Routing** — React Router v6
-- **Notifications** — React Hot Toast
-- **File Upload** — React Dropzone
+## 🚀 Project Overview
 
-## Features
+PDF Vault is a full-stack application designed to simplify document management using Artificial Intelligence.
 
-- Login / Signup / Edit profile / Change password
-- Upload PDFs with category tagging
-- AI summary view with regenerate button
-- Category management
-- AI settings (auto-summarize toggle)
-- Free/Pro plan UI with upgrade flow
-- Dark theme, mobile-first design
+Users can:
 
-## Screens
+- 📄 Upload PDF documents
+- 🤖 Generate AI-powered summaries
+- 📂 Organize PDFs into categories
+- 🔍 Search documents instantly
+- 👤 Manage profile and account settings
+- 🌙 Enjoy a clean dark-themed mobile-first interface
 
-| Screen | Route |
-|--------|-------|
-| Dashboard | `/` |
-| Upload | `/upload` |
-| AI Notes | `/ai/:id` |
-| Profile | `/profile` |
-| Edit Profile | `/profile/edit` |
-| Change Password | `/profile/security` |
-| Manage Categories | `/profile/categories` |
-| AI Settings | `/profile/ai-settings` |
-| Upgrade | `/upgrade` |
+This project is built to be deployed as a web application and can also be converted into an Android application using Capacitor.
 
-## Local Setup
+---
 
-```bash
-# Clone the repo
-git clone https://github.com/kuruvalakshmi11428-coder/pdf-vault-frontend.git
-cd pdf-vault-frontend
+# 📸 Screenshots
 
-# Install dependencies
-npm install
+## 🏠 Dashboard
 
-# Setup environment
-echo "VITE_API_URL=http://localhost:8000/api" > .env
+![Dashboard](screenshots/dashboard.png)
 
-# Start dev server
-npm run dev
+---
+
+## 📤 Upload PDF
+
+![Upload](screenshots/upload.png)
+
+---
+
+## 🤖 AI Summary
+
+![AI Summary](screenshots/summary.png)
+
+---
+
+## 👤 Profile
+
+![Profile](screenshots/profile.png)
+
+---
+
+# 🎥 Demo Video
+
+Watch the complete application demo here:
+
+**Demo Link**
+
+(Add your YouTube or Google Drive video link)
+
+---
+
+# ✨ Features
+
+✅ Secure Login & Registration
+
+✅ Upload PDF Documents
+
+✅ AI-powered PDF Summaries
+
+✅ Category Management
+
+✅ Dashboard Statistics
+
+✅ Search PDFs
+
+✅ User Profile Management
+
+✅ Change Password
+
+✅ AI Settings
+
+✅ Free / Pro UI
+
+✅ Mobile-first Responsive Design
+
+✅ Dark Theme
+
+✅ REST API Integration
+
+---
+
+# 🏗️ System Architecture
+
+```
+React Frontend
+        │
+        ▼
+Laravel REST API
+        │
+        ▼
+SQLite Database
+        │
+        ▼
+Groq AI API
+        │
+        ▼
+AI Summary
 ```
 
-## Environment Variables
+---
+
+# 🛠 Tech Stack
+
+| Technology | Description |
+|------------|-------------|
+| React 18 | Frontend Framework |
+| Vite | Build Tool |
+| React Router DOM | Routing |
+| Axios | API Communication |
+| React Dropzone | PDF Upload |
+| React Hot Toast | Notifications |
+| Tabler Icons | UI Icons |
+| CSS | Styling |
+| DM Sans | Typography |
+
+---
+
+# 📂 Folder Structure
+
+```
+src
+│
+├── assets
+│
+├── components
+│   ├── BottomNav.jsx
+│   ├── PDFCard.jsx
+│   ├── ProtectedRoute.jsx
+│   ├── SearchBar.jsx
+│   └── StatCard.jsx
+│
+├── context
+│   └── AuthContext.jsx
+│
+├── pages
+│   ├── Dashboard.jsx
+│   ├── Upload.jsx
+│   ├── AISummary.jsx
+│   ├── Profile.jsx
+│   ├── EditProfile.jsx
+│   ├── ChangePassword.jsx
+│   ├── ManageCategories.jsx
+│   ├── AISettings.jsx
+│   └── Upgrade.jsx
+│
+├── services
+│   └── api.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/pdf-vault-frontend.git
+```
+
+Go into the project
+
+```bash
+cd pdf-vault-frontend
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create the environment file
 
 ```env
 VITE_API_URL=http://localhost:8000/api
 ```
 
-## Project Structure
+Run the development server
 
-```
-src/
-├── components/
-│   ├── BottomNav.jsx       # Bottom navigation bar
-│   ├── PDFCard.jsx         # PDF list card with actions
-│   ├── ProtectedRoute.jsx  # Auth guard for routes
-│   ├── SearchBar.jsx       # Search input component
-│   └── StatCard.jsx        # Dashboard stat card
-├── context/
-│   └── AuthContext.jsx     # Global auth + plan state
-├── pages/
-│   ├── Dashboard.jsx       # Home screen with PDF list
-│   ├── Upload.jsx          # PDF upload form
-│   ├── AISummary.jsx       # AI notes + regenerate
-│   ├── Profile.jsx         # User profile screen
-│   ├── EditProfile.jsx     # Edit name/email
-│   ├── ChangePassword.jsx  # Change password
-│   ├── ManageCategories.jsx# Add/delete categories
-│   ├── AISettings.jsx      # Auto-summarize toggle
-│   └── Upgrade.jsx         # Pro plan upgrade screen
-├── services/
-│   └── api.js              # All Axios API calls
-├── App.jsx                 # Routes + auth shell
-└── main.jsx                # React entry point
+```bash
+npm run dev
 ```
 
-## Deployment
+---
 
-Build for production:
+# 🌐 Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
+VITE_API_URL=http://localhost:8000/api
+```
+
+---
+
+# 📱 Application Screens
+
+| Screen | Route |
+|----------|-----------|
+| Dashboard | / |
+| Upload PDF | /upload |
+| AI Summary | /ai/:id |
+| Profile | /profile |
+| Edit Profile | /profile/edit |
+| Change Password | /profile/security |
+| Categories | /profile/categories |
+| AI Settings | /profile/ai-settings |
+| Upgrade Plan | /upgrade |
+
+---
+
+# 📦 Build for Production
 
 ```bash
 npm run build
 ```
 
-Deploy `dist/` folder to Vercel, Netlify, or wrap with Capacitor for Android.
+The production files will be generated inside the **dist/** folder.
 
-## License
+These files can be deployed to:
 
-MIT
+- Vercel
+- Netlify
+- Firebase Hosting
+- GitHub Pages
+- Capacitor (Android App)
+
+---
+
+# 🚀 Future Improvements
+
+- 📄 OCR Support
+- 🎤 Voice Summary
+- 🌐 Multi-language AI Summaries
+- ☁ Cloud Backup
+- 📚 PDF Annotation
+- 🔖 Bookmark Pages
+- 📤 Share AI Notes
+- 📱 Android Application
+- 🍎 iOS Application
+- 🔍 Advanced Search Filters
+
+---
+
+# 🤖 AI Integration
+
+Current AI Provider:
+
+- Groq API
+
+Future Support:
+
+- OpenAI GPT
+- Google Gemini
+- Claude AI
+- Mistral AI
+
+---
+
+# 📌 Project Status
+
+🟢 Active Development
+
+Upcoming Features:
+
+- Export Notes
+- PDF Sharing
+- Offline Reading
+- Cloud Synchronization
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Author
+
+**Kuruva Lakshmi**
+
+B.Tech Computer Science Engineering
+
+📍 Hyderabad, Telangana, India
+
+GitHub
+
+(Add your GitHub Link)
+
+LinkedIn
+
+(Add your LinkedIn Link)
+
+Portfolio
+
+(Add Portfolio Link)
+
+Email
+
+(Add Email)
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ If you like this project, please consider giving it a Star ⭐ on GitHub!
