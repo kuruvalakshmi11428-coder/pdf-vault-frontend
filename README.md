@@ -24,36 +24,32 @@ This project is built to be deployed as a web application and can also be conver
 # 📸 Screenshots
 
 ## 🏠 Dashboard
+<img width="1342" height="841" alt="dash_board" src="https://github.com/user-attachments/assets/52a7e6dc-49e6-40c3-bd79-d12539c3ea98" />
 
-![Dashboard](screenshots/dashboard.png)
+
 
 ---
 
 ## 📤 Upload PDF
+<img width="1347" height="863" alt="upload" src="https://github.com/user-attachments/assets/5fd9dce0-6382-4130-8eca-dad0a11ee06a" />
 
-![Upload](screenshots/upload.png)
+
 
 ---
 
 ## 🤖 AI Summary
 
-![AI Summary](screenshots/summary.png)
+
+<img width="1347" height="863" alt="summery ai" src="https://github.com/user-attachments/assets/2278fbe2-de92-43cc-9485-f1f9fce52d8f" />
+
+
 
 ---
 
 ## 👤 Profile
 
-![Profile](screenshots/profile.png)
+<img width="1342" height="841" alt="dash_board" src="https://github.com/user-attachments/assets/403cfec4-9ba8-4c88-98c5-79df73e1898c" />
 
----
-
-# 🎥 Demo Video
-
-Watch the complete application demo here:
-
-**Demo Link**
-
-(Add your YouTube or Google Drive video link)
 
 ---
 
