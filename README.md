@@ -24,7 +24,8 @@ This project is built to be deployed as a web application and can also be conver
 # 📸 Screenshots
 
 ## 🏠 Dashboard
-<img width="1342" height="841" alt="dash_board" src="https://github.com/user-attachments/assets/52a7e6dc-49e6-40c3-bd79-d12539c3ea98" />
+<img width="1156" height="743" alt="dashboard" src="https://github.com/user-attachments/assets/2c2cbb1b-6eef-4701-bf2a-3f5bb5db22cc" />
+
 
 
 
