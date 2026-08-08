@@ -315,20 +315,11 @@ B.Tech Computer Science Engineering
 📍 Hyderabad, Telangana, India
 
 GitHub
-
-(Add your GitHub Link)
-
+https://www.linkedin.com/in/k-lakshmi-a85142384 
 LinkedIn
-
-(Add your LinkedIn Link)
-
-Portfolio
-
-(Add Portfolio Link)
-
+https://www.linkedin.com/in/k-lakshmi-a85142384 
 Email
-
-(Add Email)
+kuruvalakshmi11428@gmail.com
 
 ---
 
